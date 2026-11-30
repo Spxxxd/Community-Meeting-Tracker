@@ -1,0 +1,185 @@
+{
+  "theme": "Light theme default with high-trust civic palette (Warm Slate / Deep Indigo / Emerald / Amber) and seamless dark theme support",
+  "archetype": "Civic Precision & Democratic Transparency (Organic & Earthy meets Swiss Clarity)",
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "link": "#1E40AF",
+          "error": "#B91C1C",
+          "success": "#047857",
+          "warning": "#B45309"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "border": "#E2E8F0",
+          "border_highlight": "#CBD5E1",
+          "hover_bg": "#F1F5F9"
+        }
+      },
+      {
+        "name": "card_subtle",
+        "kind": "solid",
+        "bg": "#F1F5F9",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "badge_success",
+        "kind": "solid",
+        "bg": "#ECFDF5",
+        "on_bg": "#065F46",
+        "on_bg_muted": "#047857"
+      },
+      {
+        "name": "badge_warning",
+        "kind": "solid",
+        "bg": "#FFFBEB",
+        "on_bg": "#92400E",
+        "on_bg_muted": "#B45309"
+      },
+      {
+        "name": "badge_danger",
+        "kind": "solid",
+        "bg": "#FEF2F2",
+        "on_bg": "#991B1B",
+        "on_bg_muted": "#B91C1C"
+      },
+      {
+        "name": "badge_info",
+        "kind": "solid",
+        "bg": "#EFF6FF",
+        "on_bg": "#1E40AF",
+        "on_bg_muted": "#2563EB"
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "hero",
+        "kind": "image",
+        "contrast_against": "#0F172A",
+        "guarantee": "scrim: linear-gradient(135deg, rgba(15,23,42,0.88) 0%, rgba(30,41,59,0.78) 100%)",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#E2E8F0",
+        "roles": {
+          "link": "#93C5FD",
+          "error": "#FCA5A5",
+          "success": "#6EE7B7"
+        }
+      },
+      {
+        "name": "glass_header",
+        "kind": "glass",
+        "contrast_against": "#F8FAFC",
+        "guarantee": "backdrop-blur-xl bg-white/85 border-b border-slate-200/80 shadow-xs",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B"
+      }
+    ],
+    "accent": "#2563EB",
+    "on_accent": "#FFFFFF",
+    "secondary_accent": "#0D9488",
+    "on_secondary_accent": "#FFFFFF"
+  },
+  "typography": {
+    "font_family_heading": "Outfit Variable, sans-serif",
+    "font_family_sans": "Plus Jakarta Sans Variable, sans-serif",
+    "font_family_mono": "IBM Plex Mono, monospace",
+    "scale_px": {
+      "display": 56,
+      "h1": 40,
+      "h2": 30,
+      "h3": 22,
+      "h4": 18,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "display_weight": "font-bold tracking-tight",
+      "h1_weight": "font-bold tracking-tight",
+      "h2_weight": "font-semibold tracking-tight",
+      "h3_weight": "font-semibold",
+      "overline": "uppercase tracking-[0.18em] text-xs font-semibold text-slate-500"
+    }
+  },
+  "entry_surfaces": {
+    "/": "split hero — civic purpose + key metrics left, live interactive community decisions highlight card right",
+    "/login": "branded split login — community trust & quick demo accounts panel left, credential form right",
+    "/register": "branded split register — citizen member onboarding perks left, registration form right",
+    "/dashboard": "command center — 4-stat highlight metrics top, quick action drawer, split upcoming meetings agenda and live decision tracker table",
+    "/meetings": "structured schedule & agenda builder with quorum attendance counters and filterable past/upcoming tabs",
+    "/decisions": "board-level decision register with status lifecycle, vote records, impact rating, and tied action items",
+    "/actions": "Kanban & list action tracker with owner avatars, approaching deadlines, priority tags, and reminder dispatch buttons",
+    "/archive": "searchable repository of past minutes, recorded resolutions, downloadable PDF/export, and vote summaries"
+  },
+  "image_urls": {
+    "hero_community_collaboration": {
+      "url": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwyfHxjb21tdW5pdHklMjBtZWV0aW5nJTIwZ3JvdXAlMjBkaXNjdXNzaW9ufGVufDB8fHx8MTc5NTM0OTE2NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Engaged community members gathered in discussion room discussing civic agenda",
+      "usage": "Landing page hero background with high-contrast scrim overlay and about section feature"
+    },
+    "town_hall_meeting": {
+      "url": "https://images.unsplash.com/photo-1568992688065-536aad8a12f6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxjb21tdW5pdHklMjBtZWV0aW5nJTIwZ3JvdXAlMjBkaXNjdXNzaW9ufGVufDB8fHx8MTc5NTM0OTE2NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Community working group sitting around table reviewing decision documents",
+      "usage": "Meeting details sidebar, empty state illustrators, or committee header"
+    },
+    "civic_dialogue": {
+      "url": "https://images.unsplash.com/photo-1529209076408-5a115ec9f1c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHw0fHxjb21tdW5pdHklMjBtZWV0aW5nJTIwZ3JvdXAlMjBkaXNjdXNzaW9ufGVufDB8fHx8MTc5NTM0OTE2NHww&ixlib=rb-4.1.0&q=85",
+      "description": "Residents in collaborative community circle discussing action items",
+      "usage": "Testimonial or civic governance principles banner"
+    }
+  },
+  "visual_enhancers": {
+    "status_indicators": {
+      "proposed": "badge_info (Draft/Proposed)",
+      "under_review": "badge_warning (In Discussion)",
+      "approved": "badge_success (Approved/Adopted)",
+      "in_progress": "badge_info (Action in Progress)",
+      "completed": "badge_success (Resolved/Fulfilled)",
+      "rejected": "badge_danger (Voted Down)",
+      "overdue": "badge_danger with pulse dot (Action Overdue)"
+    },
+    "tactile_borders": "1px solid border-slate-200/90 dark:border-slate-800 rounded-xl bg-white dark:bg-slate-900 shadow-[0_1px_3px_rgba(15,23,42,0.05),0_1px_2px_rgba(15,23,42,0.03)]",
+    "glass_nav": "backdrop-blur-md bg-white/80 dark:bg-slate-900/80 sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800"
+  },
+  "grids_and_layouts": {
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-8",
+    "main_content_split": "grid grid-cols-1 lg:grid-cols-12 gap-8 items-start",
+    "agenda_timeline_layout": "relative pl-6 border-l-2 border-blue-200 dark:border-blue-900 space-y-6",
+    "kanban_layout": "grid grid-cols-1 md:grid-cols-3 gap-6"
+  },
+  "motion": {
+    "transitions": "transition-colors duration-150 ease-out, transition-transform duration-150 ease-out",
+    "card_hover": "hover:-translate-y-0.5 hover:shadow-md transition-all duration-200",
+    "reduced_motion": "Respect prefers-reduced-motion via standard tailwind motion-reduce:transition-none"
+  },
+  "accessibility": {
+    "wcag_compliance": "WCAG AA (minimum 4.5:1 text contrast on all normal text, 3:1 on large text)",
+    "data_testids": "MANDATORY on all buttons, forms, inputs, tabs, modal triggers, and action buttons using kebab-case e.g. data-testid=\"create-meeting-btn\", data-testid=\"login-submit-btn\", data-testid=\"decision-status-select\"",
+    "focus_rings": "focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 outline-none"
+  },
+  "instructions_to_main_agent": [
+    "Seed demo admin (admin@community.org / password) and demo member (member@community.org / password) on backend seed.",
+    "Support both in-app reminder banners (highlighting overdue actions & upcoming meetings) and simulated email reminder trigger with preview modal.",
+    "Implement full lifecycle: Meeting scheduling -> Agenda items -> Attendance RSVP -> Live Recording -> Decision vote tallying -> Action item assignment with deadlines -> In-app reminder notifications -> Final Archive.",
+    "Use date formatting in standard international readable format (e.g., '14 Oct 2026, 06:30 PM') suitable for broad audience.",
+    "Ensure all components use @/components/ui/ components on @base-ui/react properly (using SelectValue children function for labels, etc.).",
+    "Include export capabilities (Export Meeting Minutes to Markdown/Text/Printable View) in the Archive & Meeting details."
+  ]
+}
