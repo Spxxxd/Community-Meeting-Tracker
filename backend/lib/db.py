@@ -10,11 +10,20 @@ from pymongo import ASCENDING, DESCENDING, IndexModel
 
 load_dotenv(Path(__file__).parent.parent / ".env")
 
-mongo_url = os.environ["MONGO_URL"]
-client = AsyncIOMotorClient(mongo_url)
-db = client[os.environ["DB_NAME"]]
-
 logger = logging.getLogger(__name__)
+
+# Allow boot without Mongo so you can deploy first and fill MONGO_URL later.
+_mongo_url = os.environ.get("MONGO_URL", "").strip()
+_db_name = os.environ.get("DB_NAME", "community_tracker").strip() or "community_tracker"
+
+if _mongo_url:
+    client = AsyncIOMotorClient(_mongo_url)
+    db = client[_db_name]
+else:
+    # Dummy so imports succeed. API routes that touch db will fail until you set MONGO_URL.
+    client = None  # type: ignore
+    db = None  # type: ignore
+    logger.warning("MONGO_URL is not set — app will start but database features are disabled until you add it.")
 
 # One entry per collection: every field a route filters, sorts, or dedupes on. Applied by ensure_indexes() at startup.
 INDEXES: dict[str, list[IndexModel]] = {
@@ -53,6 +62,9 @@ INDEXES: dict[str, list[IndexModel]] = {
 
 
 async def ensure_indexes() -> None:
+    if db is None:
+        logger.warning("Skipping index creation — MONGO_URL not set")
+        return
     for collection, models in INDEXES.items():
         for model in models:  # one at a time so a bad spec skips only itself
             try:

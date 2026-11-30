@@ -37,7 +37,8 @@ async def lifespan(app: FastAPI):
     app.state.index_task.cancel()  # stop a build still running before its client closes
     with suppress(asyncio.CancelledError):
         await app.state.index_task
-    client.close()
+    if client is not None:
+        client.close()
 
 
 # Create the main app without a prefix
