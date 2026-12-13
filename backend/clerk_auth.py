@@ -136,8 +136,9 @@ def _jwks_client(secret_key: str) -> jwt.PyJWKClient:
     )
 
 
+
 def verify_session_token(token: str) -> dict:
-    """Verify Clerk session token."""
+    """Verify Clerk session token and log the actual verification error."""
 
     try:
         key = _jwks_client(
@@ -151,11 +152,18 @@ def verify_session_token(token: str) -> dict:
             leeway=5,
         )
 
-    except (jwt.PyJWTError, requests.RequestException, ValueError):
+    except Exception as e:
+        import logging
+        logging.getLogger(__name__).exception(
+            "Clerk session verification failed: %s: %s",
+            type(e).__name__,
+            str(e),
+        )
         raise HTTPException(
             status_code=401,
             detail="Invalid or expired session",
         )
+
 
 
 def require_user(request: Request) -> dict:
